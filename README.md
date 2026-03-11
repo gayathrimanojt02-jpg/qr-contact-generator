@@ -1,2 +1,12 @@
 # qr-contact-generator
-A QR code contact generator built using python, Streamlit and qrcode library.
+This project generates a QR Code for contact details using Streamlit.
+
+
+##Technologies
+-Python
+-Streamlit
+-qrcode
+
+##How to run
+pip install streamlit qrcode
+python -m streamlit run qr.py
